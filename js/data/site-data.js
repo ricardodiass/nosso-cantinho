@@ -80,6 +80,8 @@ export const SITE_DATA = {
     { id: "momento-08", src: "assets/images/gallery/momento-08.webp", caption: "Mais uma foto pra lembrar desse dia.", ratio: "16 / 9" },
     { id: "momento-09", src: "assets/images/gallery/momento-09.webp", caption: "\"Cadê o chocolate\" kkkkkkkkkk.", ratio: "9 / 16" },
     { id: "momento-10", src: "assets/images/gallery/momento-10.webp", caption: "Que mulher maravilhosa...", ratio: "3 / 4" },
+    { id: "momento-11", src: "assets/images/gallery/momento-11.webp", caption: "Airbnb com o amor da minha vida", ratio: "9 / 16" },
+    { id: "momento-12", src: "assets/images/gallery/momento-12.webp", caption: "nossa careta de sempre", ratio: "3 / 2"},
     { id: "foto-final", src: "assets/images/final.webp", caption: "Mais um momento nosso.", ratio: "9 / 16" },
   ],
 
