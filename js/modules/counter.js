@@ -64,7 +64,12 @@ export function initCounter(data) {
   note.textContent = "";
   const update = () => {
     const parts = calculateParts(start, new Date());
-    values.forEach((element, index) => { element.textContent = String(parts[index]); });
+    let started = false;
+    values.forEach((element, index) => {
+      element.textContent = String(parts[index]);
+      if (parts[index] !== 0 || index >= 2) started = true;
+      element.parentElement.hidden = !started;
+    });
   };
   update();
   window.setInterval(update, 1000);

@@ -1,5 +1,7 @@
 import { $, prefersReducedMotion } from "../utils/helpers.js";
 
+const HEART = new Path2D("M12 21s-8-5.3-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.7-8 11-8 11z");
+
 export function initParticles() {
   const canvas = $("#fx");
   const context = canvas?.getContext("2d");
@@ -46,8 +48,11 @@ export function initParticles() {
         ? Math.max(0, Math.min(1, particle.life / 18) * particle.alpha)
         : particle.alpha;
       context.fillStyle = particle.color;
-      context.font = `${particle.size}px serif`;
-      context.fillText("♥", particle.x, particle.y);
+      context.save();
+      context.translate(particle.x, particle.y);
+      context.scale(particle.size / 20, particle.size / 20);
+      context.fill(HEART);
+      context.restore();
       if (!Number.isFinite(particle.life) && particle.y < -20) {
         particle.y = height + 12;
         particle.x = Math.random() * width;

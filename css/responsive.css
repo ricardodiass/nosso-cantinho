@@ -25,7 +25,7 @@
   body { font-size: .98rem; }
   .container, .container--narrow { width: calc(100% - 2rem); }
   .section { padding: 4rem 0; }
-  .section-subtitle { margin-bottom: 2rem; font-size: 1.5rem; }
+  .section-subtitle { margin-bottom: 2rem; font-size: 1.2rem; }
   .gate { padding: 1.25rem; }
   .gate__content { padding-block: 1rem; }
   .gate__invitation { max-width: 18rem; margin-inline: auto; }
@@ -33,7 +33,7 @@
   .gate__ornament { top: 4%; right: 7%; }
   .timeline { padding-left: 2rem; }
   .timeline::before { left: .35rem; }
-  .timeline__item::before { left: -1.85rem; }
+  .timeline__item::before { left: -2.4rem; }
   .timeline__title { font-size: 1.55rem; }
   .counter-grid { gap: .55rem; }
   .counter-unit { padding: .85rem .25rem; border-radius: .75rem; }
@@ -68,7 +68,7 @@
   .lightbox__nav--next { right: .25rem; }
   .envelope-wrap { min-height: 12rem; }
   .envelope { height: 11.3rem; }
-  .letter-paper__text { font-size: 1.5rem; }
+  .letter-paper__text { font-size: 1.2rem; }
   .music-card { padding: 1.1rem; }
   .dream-form { flex-direction: column; }
   .dream-form .button { width: 100%; }
@@ -106,4 +106,12 @@
   .timeline-delete-dialog__actions {
     grid-template-columns: 1fr;
   }
+}
+
+@media (max-width: 600px) {
+  .gallery-item__button { padding: 0; }
+  .gallery-item figcaption { font-size: 1.05rem; }
+  .gallery-item { padding: .35rem .35rem .15rem; }
+  .counter-unit { flex-basis: calc(33% - .6rem); }
+  .music-vinyl { width: 3.4rem; height: 3.4rem; }
 }
