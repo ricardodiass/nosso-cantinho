@@ -49,9 +49,9 @@ export const SITE_DATA = {
       photo: null,
     },
     {
-      id: "primeira-viagem-arrais",
+      id: "primeira-viagem-arraias",
       date: "17/10/2026",
-      title: "Nossa primeira viagem — Arrais kkkkk",
+      title: "Nossa primeira viagem — Arraias kkkkk",
       description: "Nossa primeira viagem juntos, mais um capítulo especial para guardar na memória.",
       photo: null,
     },
