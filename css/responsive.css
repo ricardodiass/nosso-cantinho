@@ -115,3 +115,10 @@
   .counter-unit { flex-basis: calc(33% - .6rem); }
   .music-vinyl { width: 3.4rem; height: 3.4rem; }
 }
+
+
+@media (max-width: 700px) {
+  .videos-grid { grid-template-columns: minmax(0, 1fr); max-width: 26rem; gap: 1rem; }
+  .video-card video { max-height: 34rem; }
+  .video-card h3 { font-size: 1.4rem; }
+}
